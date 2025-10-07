@@ -1,0 +1,17 @@
+POST http://localhost:8080/api/metadata/taskdefs
+Content-Type: application/json
+
+[
+  {
+    "name": "HTTP_GET_TASK",
+    "description": "Simple HTTP GET task example",
+    "ownerEmail": "dev@example.com",
+    "retryCount": 3,
+    "timeoutSeconds": 60,
+    "responseTimeoutSeconds": 30
+  }
+]
+
+###
+GET http://localhost:8080/api/metadata/taskdefs
+Content-Type: application/json
